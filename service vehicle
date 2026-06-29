@@ -1,0 +1,76 @@
+import java.util.*;
+
+//abstract class VehicleService {
+//	String customerName;
+//	String vehicleNo;
+//	String serivceType;
+//
+//	VehicleService(String customerName, String vechicleNo, String serivceType) {
+//		this.customerName = customerName;
+//		this.vehicleNo = vechicleNo;
+//		this.serivceType = serivceType;
+//	}
+//
+//	abstract void displayServiceDetails();
+//
+//	void displayServiceDetails1() {
+//		System.out.println("customerName:" + customerName);
+//		System.out.println("vehicleNo:" + vehicleNo);
+//		System.out.println("serivceType:" + serivceType);
+//
+//	}
+//
+//	abstract double calculateServiceCharnge();
+//}
+//
+//class carservice extends VehicleService {
+//	double sparePartsCost;
+//
+//	carservice(String customerName, String vechicleNo, String serivceType, double sparePartsCost ) {
+//		super(customerName, vechicleNo, serivceType);
+//		this.sparePartsCost = sparePartsCost;
+//	}
+//
+//	double calculateServiceCharnge() {
+//		return 2000 + sparePartsCost;
+//	}
+//
+//	void displayServiceDetails() {
+//		displayServiceDetails1();
+//		System.out.println("CAR");
+//		System.out.println("sparePartsCost =" + sparePartsCost);
+//		System.out.println("calculateServiceCharnge =" + calculateServiceCharnge());
+//		System.out.println(" ");
+//	}
+//}
+//
+//class bikeservice extends VehicleService {
+//	double sparePartsCost;
+//
+//	bikeservice(String customerName, String vechicelNo, String serivceType, double sparePartsCost) {
+//		super(customerName, vechicelNo, serivceType);
+//		this.sparePartsCost = sparePartsCost;
+//	}
+//
+//	double calculateServiceCharnge() {
+//		return 800 + sparePartsCost;
+//	}
+//
+//	void displayServiceDetails() {
+//		displayServiceDetails1();
+//		System.out.println("BIKE");
+//		System.out.println("sparePartsCost =" + sparePartsCost);
+//		System.out.println("calculateServiceCharnge =" + calculateServiceCharnge());
+//		System.out.println(" ");
+//	}
+//}
+//
+//public class Project {
+//	public static void main(String... viv) {
+//		VehicleService s;
+//		s = new carservice("DEEPAN", "TN47AU4317", "General Service", 3500);
+//		s.displayServiceDetails();
+//		s = new bikeservice("VINOTH", "TN47AB1243", "oil Service", 3500);
+//		s.displayServiceDetails();
+//	}
+//}
